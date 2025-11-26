@@ -7,6 +7,10 @@
 #     print("ВЫХОД")
 
 
-print("jfdkn")
-name = 1213
+class car:
+  def __speed__(self, speed):
+    self.speed = speed
+    print("скорость машины:", self.speed)
+
+  
     
